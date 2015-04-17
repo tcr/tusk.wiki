@@ -18,6 +18,8 @@ Targets
 
 Output
 
+Build reference:
+
 ```
 {
   "id": <what>,
@@ -31,3 +33,7 @@ Output
   }]
 }
 ```
+
+Job:
+
+Take a build reference and create an output. Id'd by order.
